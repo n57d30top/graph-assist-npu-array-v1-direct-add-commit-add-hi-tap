@@ -1,0 +1,27 @@
+﻿[
+    {
+        "remotePath":  "[runner]/outputs/runtime/silicon-openlane-live-materialization/silicon-openlane-live-run_a98db83c-f054-4838-84d6-053fcc1ef4af/design/runs/sovryn_silicon_candidate_a086bece_9072_48c3_b99f_c7d9cdec16ad_local_primary/12-openroad-staprepnr/summary.rpt",
+        "localPath":  "[repo]/outputs\\runtime\\silicon-openlane-live-materialization\\direct-alpha-runs\\graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41\\remote-reports\\12-openroad-staprepnr__summary.rpt"
+    },
+    {
+        "remotePath":  "[runner]/outputs/runtime/silicon-openlane-live-materialization/silicon-openlane-live-run_a98db83c-f054-4838-84d6-053fcc1ef4af/design/runs/sovryn_silicon_candidate_a086bece_9072_48c3_b99f_c7d9cdec16ad_local_primary/39-openroad-checkantennas/reports/antenna_summary.rpt",
+        "localPath":  "[repo]/outputs\\runtime\\silicon-openlane-live-materialization\\direct-alpha-runs\\graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41\\remote-reports\\39-openroad-checkantennas__antenna_summary.rpt"
+    },
+    {
+        "remotePath":  "[runner]/outputs/runtime/silicon-openlane-live-materialization/silicon-openlane-live-run_a98db83c-f054-4838-84d6-053fcc1ef4af/design/runs/sovryn_silicon_candidate_a086bece_9072_48c3_b99f_c7d9cdec16ad_local_primary/43-openroad-repairantennas/2-openroad-checkantennas/reports/antenna_summary.rpt",
+        "localPath":  "[repo]/outputs\\runtime\\silicon-openlane-live-materialization\\direct-alpha-runs\\graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41\\remote-reports\\43-openroad-repairantennas__antenna_summary.rpt"
+    },
+    {
+        "remotePath":  "[runner]/outputs/runtime/silicon-openlane-live-materialization/silicon-openlane-live-run_a98db83c-f054-4838-84d6-053fcc1ef4af/design/runs/sovryn_silicon_candidate_a086bece_9072_48c3_b99f_c7d9cdec16ad_local_primary/48-openroad-checkantennas-1/reports/antenna_summary.rpt",
+        "localPath":  "[repo]/outputs\\runtime\\silicon-openlane-live-materialization\\direct-alpha-runs\\graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41\\remote-reports\\48-openroad-checkantennas-1__antenna_summary.rpt"
+    },
+    {
+        "remotePath":  "[runner]/outputs/runtime/silicon-openlane-live-materialization/silicon-openlane-live-run_a98db83c-f054-4838-84d6-053fcc1ef4af/design/runs/sovryn_silicon_candidate_a086bece_9072_48c3_b99f_c7d9cdec16ad_local_primary/57-openroad-stapostpnr/summary.rpt",
+        "localPath":  "[repo]/outputs\\runtime\\silicon-openlane-live-materialization\\direct-alpha-runs\\graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41\\remote-reports\\57-openroad-stapostpnr__summary.rpt"
+    },
+    {
+        "remotePath":  "[runner]/outputs/runtime/silicon-openlane-live-materialization/silicon-openlane-live-run_a98db83c-f054-4838-84d6-053fcc1ef4af/openlane.log",
+        "localPath":  "[repo]/outputs\\runtime\\silicon-openlane-live-materialization\\direct-alpha-runs\\graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41\\remote-reports\\openlane.log"
+    }
+]
+

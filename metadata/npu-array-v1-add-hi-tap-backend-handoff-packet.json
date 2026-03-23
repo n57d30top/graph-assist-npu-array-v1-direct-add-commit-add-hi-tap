@@ -1,0 +1,145 @@
+﻿{
+  "schemaVersion": "ops.silicon-add-hi-tap-backend-handoff-packet.v1",
+  "generatedAt": "2026-03-23T07:09:58.377Z",
+  "frozenMainlineRunRef": "outputs/runtime/silicon-openlane-live-materialization/direct-alpha-runs/graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41",
+  "frozenMainlineMetrics": {
+    "hpwlUm": 10937.14,
+    "averageSinkWireLengthUm": 312.92,
+    "setupWnsNs": -7.9335,
+    "setupViolations": 459,
+    "placementWorstSlackNs": {
+      "best": -3,
+      "worst": -3.32
+    },
+    "finalAntennaOffenderCount": 0,
+    "totalWireLengthUm": 70194,
+    "lowMetalSharePercent": 91.59,
+    "layerLengthsUm": {
+      "li1": 0,
+      "met1": 31916,
+      "met2": 32377,
+      "met3": 2773,
+      "met4": 3047,
+      "met5": 79
+    }
+  },
+  "nativeReportRefs": {
+    "openlaneLog": "outputs/runtime/silicon-openlane-live-materialization/direct-alpha-runs/graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41/remote-reports/openlane.log",
+    "postPnrSummary": "outputs/runtime/silicon-openlane-live-materialization/direct-alpha-runs/graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41/remote-reports/57-openroad-stapostpnr__summary.rpt",
+    "finalAntennaSummary": "outputs/runtime/silicon-openlane-live-materialization/direct-alpha-runs/graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41/remote-reports/48-openroad-checkantennas-1__antenna_summary.rpt",
+    "transientAntennaSummary": "outputs/runtime/silicon-openlane-live-materialization/direct-alpha-runs/graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41/remote-reports/39-openroad-checkantennas__antenna_summary.rpt",
+    "repairedAntennaSummary": "outputs/runtime/silicon-openlane-live-materialization/direct-alpha-runs/graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41/remote-reports/43-openroad-repairantennas__antenna_summary.rpt"
+  },
+  "hotspotSignature": {
+    "hotspotCount": 6,
+    "maxTransientPR": 1.25,
+    "cmdDataSignals": [
+      "cmd_data[10]",
+      "cmd_data[4]",
+      "cmd_data[13]",
+      "cmd_data[15]",
+      "cmd_data[14]"
+    ],
+    "cmdAddrSignals": [
+      "cmd_addr[0]"
+    ],
+    "cmdOpcodeSignals": [],
+    "orderedTargets": [
+      {
+        "priority": 1,
+        "signal": "cmd_data[10]",
+        "pin": "hold233/A",
+        "layer": "met3",
+        "pOverR": 1.25,
+        "partial": 498.86,
+        "required": 400
+      },
+      {
+        "priority": 2,
+        "signal": "cmd_addr[0]",
+        "pin": "hold228/A",
+        "layer": "met3",
+        "pOverR": 1.23,
+        "partial": 491.24,
+        "required": 400
+      },
+      {
+        "priority": 3,
+        "signal": "cmd_data[4]",
+        "pin": "hold231/A",
+        "layer": "met3",
+        "pOverR": 1.2,
+        "partial": 478.79,
+        "required": 400
+      },
+      {
+        "priority": 4,
+        "signal": "cmd_data[13]",
+        "pin": "hold234/A",
+        "layer": "met3",
+        "pOverR": 1.16,
+        "partial": 464.57,
+        "required": 400
+      },
+      {
+        "priority": 5,
+        "signal": "cmd_data[15]",
+        "pin": "hold232/A",
+        "layer": "met3",
+        "pOverR": 1.16,
+        "partial": 463.3,
+        "required": 400
+      },
+      {
+        "priority": 6,
+        "signal": "cmd_data[14]",
+        "pin": "hold227/A",
+        "layer": "met3",
+        "pOverR": 1.04,
+        "partial": 414.03,
+        "required": 400
+      }
+    ]
+  },
+  "operatorFocus": {
+    "targetCells": [
+      "hold233",
+      "hold228",
+      "hold231",
+      "hold234",
+      "hold232",
+      "hold227"
+    ],
+    "targetPins": [
+      "hold233/A",
+      "hold228/A",
+      "hold231/A",
+      "hold234/A",
+      "hold232/A",
+      "hold227/A"
+    ],
+    "targetSignals": [
+      "cmd_data[10]",
+      "cmd_data[4]",
+      "cmd_data[13]",
+      "cmd_data[15]",
+      "cmd_data[14]",
+      "cmd_addr[0]"
+    ],
+    "targetLayer": "met3",
+    "objective": "Tighten the compact command-data shell corridor without reopening final antenna offenders or regressing the promoted add_hi_tap setup trade."
+  },
+  "backendChecklist": [
+    "Inspect placement locality around hold233, hold228, hold231, hold234, hold232, and hold227 in the frozen add_hi_tap run.",
+    "Confirm whether the six hotspot legs share one narrow met3 corridor or one poor local buffering zone.",
+    "Prefer one native backend placement or routing intervention on that corridor before any new RTL or config family is considered.",
+    "Reject any follow-up that broadens cmd_opcode participation or reopens final antenna offenders.",
+    "Compare any backend rerun first against the frozen add_hi_tap baseline, not against earlier negative side branches."
+  ],
+  "doNotDo": [
+    "Do not reopen RTL mutation search from this line.",
+    "Do not open another config-only spread, locality, or hold-slack wave without narrower native evidence.",
+    "Do not treat HPWL-only wins as promotion candidates if sink or setup regresses."
+  ]
+}
+
