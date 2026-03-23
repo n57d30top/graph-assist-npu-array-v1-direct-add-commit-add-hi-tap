@@ -46,8 +46,18 @@ For the cleanest reproducible public checkpoint, use a tagged GitHub release plu
 
 If you want to anchor the release on an L2 chain, the best single digest to store is the SHA-256 of that release ZIP asset. For stronger evidence, keep the release tag, commit SHA, and ZIP SHA-256 together. Details are in `docs/BLOCKCHAIN_ANCHORING.md`.
 
+Anchored release:
+
+- release tag: `v0.1.0`
+- release ZIP: `graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-v0.1.0.zip`
+- SHA-256: `1da013937275b162f1022d6bd1330608566b102fd3afc5f6cdcff419da54a191`
+- Base L2 transaction: `0x13ff9283f4d2ce6b9c81dd4502985ff56e23ba4a27bb09ddbe138a88543b7f95`
+- explorer: `https://basescan.org/tx/0x13ff9283f4d2ce6b9c81dd4502985ff56e23ba4a27bb09ddbe138a88543b7f95`
+
+The release ZIP is also kept in this repository as a convenience snapshot under `release-assets/`.
+
 ## Notes
 
 - metadata copied from the source workspace was lightly sanitized to replace local absolute paths with placeholders
 - `OPEN_SOURCE_NOTES.md` lists remaining publication decisions and caveats
-- the repository is licensed under the MIT License
+- the repository uses a dual-license model described in `LICENSE`
