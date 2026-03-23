@@ -1,22 +1,32 @@
-## Graph-Assist NPU Array V1 Direct Add Commit Add Hi Tap
+# Graph-Assist NPU Array V1
 
-This bundle is a curated open-source export for the frozen `direct-add-commit-add-hi-tap` NPU Array V1 line.
+Curated open-source export for the frozen `direct-add-commit-add-hi-tap` branch of the Sovryn NPU Array V1 line.
 
-Included:
+This repository packages the exact self-contained RTL candidate, basic verification harnesses, and the most relevant physical-design evidence from the promoted backend run.
 
-- the exact self-contained RTL candidate used for the promoted branch
-- a C++ Verilator smoke test
-- a SymbiYosys formal harness
-- backend handoff notes and compact machine-readable metadata
-- the key OpenLane report artifacts for the frozen run
+## Included
 
-Reference IDs:
+- self-contained RTL for the promoted candidate
+- Verilator smoke test
+- SymbiYosys formal harness
+- compact metadata and handoff notes
+- key OpenLane timing and antenna reports from the frozen run
+
+## Canonical references
 
 - candidate: `silicon-candidate:a086bece-9072-48c3-b99f-c7d9cdec16ad`
 - mutation: `mutation:alpha:npu_array_v1:operand-bank-shell-readback-thin-lane-observe-tap-direct-add-commit-add-hi-tap`
 - frozen run: `graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-2026-03-22T14-14-52-fetch-2026-03-22T14-29-41`
 
-Quick start:
+## Repository layout
+
+- `rtl/` promoted RTL payload
+- `verification/` simulation and formal harnesses
+- `metadata/` machine-readable provenance and report mapping
+- `reports/` selected OpenLane outputs
+- `docs/` operator-facing notes and anchoring guidance
+
+## Quick start
 
 ```bash
 verilator --cc rtl/graph_assist_npu_array_v1_direct_add_commit_add_hi_tap.v --exe verification/npu_array_v1_tb.cpp --top-module sovryn_pan_stem_npu_array_top
@@ -24,11 +34,20 @@ make -C obj_dir -f Vsovryn_pan_stem_npu_array_top.mk Vsovryn_pan_stem_npu_array_
 ./obj_dir/Vsovryn_pan_stem_npu_array_top
 ```
 
-Formal:
+## Formal check
 
 ```bash
 sby -f verification/npu_array_v1.sby
 ```
 
-The copied metadata was lightly sanitized to replace local repo and runner absolute paths with placeholders.
-Review [OPEN_SOURCE_NOTES.md](/C:/claude/SovrynClean/outputs/share/graph-assist-npu-array-v1-direct-add-commit-add-hi-tap-open-source-20260323/OPEN_SOURCE_NOTES.md) before publishing.
+## Release provenance
+
+For the cleanest reproducible public checkpoint, use a tagged GitHub release plus the uploaded release ZIP asset.
+
+If you want to anchor the release on an L2 chain, the best single digest to store is the SHA-256 of that release ZIP asset. For stronger evidence, keep the release tag, commit SHA, and ZIP SHA-256 together. Details are in `docs/BLOCKCHAIN_ANCHORING.md`.
+
+## Notes
+
+- metadata copied from the source workspace was lightly sanitized to replace local absolute paths with placeholders
+- `OPEN_SOURCE_NOTES.md` lists remaining publication decisions and caveats
+- the repository is licensed under the MIT License
